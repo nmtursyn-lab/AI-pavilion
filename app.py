@@ -174,7 +174,7 @@ with tab1:
                         "Обнови зонирование, пересчитай площади и заново проверь нормативные требования с учётом этой правки."
                     )
                     response = client.models.generate_content(
-                        model="gemini-2.5-flash",
+                        model="gemini-3.8-flash",
                         contents=refine_prompt,
                     )
                     st.session_state.ai_result = response.text
