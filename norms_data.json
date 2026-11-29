@@ -1,0 +1,30 @@
+{
+  "bionic_forms": {
+    "U-образная лента (Ribbon Loop)": {
+      "description": "Непрерывная криволинейная оболочка с плавным переходом стен в кровлю и центральным световым ядром.",
+      "optimal_span_m": "12–24 м",
+      "structural_note": "Требует пространственного металлокаркаса или клееных деревянных балок с шагом 3–4 м."
+    },
+    "Волновая оболочка (Wave Shell)": {
+      "description": "Бионическое покрытие с переменным сечением, имитирующее рельеф или движение воды.",
+      "optimal_span_m": "15–30 м",
+      "structural_note": "Хорошо распределяет снеговую и ветровую нагрузки при двойной кривизне."
+    },
+    "Ячеистый купол (Voronoi / Honeycomb)": {
+      "description": "Сетчатая несущая структура из многоугольных модулей с естественным верхним светом.",
+      "optimal_span_m": "18–36 м",
+      "structural_note": "Минимальный расход материала на перекрытие больших безопорных пролётов."
+    }
+  },
+  "normative_rules_rk": {
+    "min_ceiling_height_public_m": 3.3,
+    "min_atrium_height_m": 6.5,
+    "evacuation_corridor_min_width_m": 1.8,
+    "staircase_min_width_m": 1.35,
+    "elevator_required_above_floors": 2,
+    "terrace_railing_min_height_m": 1.2,
+    "cafe_area_per_seat_sqm": 1.8,
+    "sanitary_block_min_percent": 6.0,
+    "technical_block_min_percent": 8.0
+  }
+}
